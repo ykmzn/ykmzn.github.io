@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: docs   # GitHub Pages は main ブランチの /docs を配信する
+  resources:
+    - .nojekyll      # GitHub Pages の Jekyll 処理を無効にする
+
+lang: ja
+
+website:
+  title: "Yuki Mizuno"
+  site-url: https://ykmzn.github.io/
+  navbar:
+    left:
+      - href: index.qmd
+        text: ホーム
+
+format:
+  html:
+    theme: cosmo

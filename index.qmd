@@ -1,0 +1,19 @@
+---
+title: "Yuki Mizuno"
+subtitle: "Columbia University"
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/ykmzn
+---
+
+
+## 研究テーマ
+
+- Exposomics
+
+## 連絡先
+
+- TBD

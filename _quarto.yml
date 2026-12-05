@@ -3,6 +3,7 @@ project:
   output-dir: docs   # GitHub Pages は main ブランチの /docs を配信する
   resources:
     - .nojekyll      # GitHub Pages の Jekyll 処理を無効にする
+    - google340befde4cde2164.html   # Google Search Console の所有権確認用
 
 lang: ja
 
